@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports - Payroll Management System</title>
+    <style>
+        /* Reset and basic styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+        }
+        body {
+            background-color: #f5f7fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        /* Container styling */
+        .container {
+            background-color: #fff;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            max-width: 500px;
+            width: 100%;
+            text-align: center;
+        }
+
+        /* Header styling */
+        h1 {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        hr {
+            border: 0;
+            height: 1px;
+            background-color: #ddd;
+            margin: 20px 0;
+        }
+
+        /* Report links */
+        .report-links {
+            display: grid;
+            gap: 12px;
+            margin-top: 20px;
+        }
+        .report-links a {
+            display: flex;
+            align-items: center;
+            font-size: 1em;
+            color: #333;
+            font-weight: 600;
+            padding: 12px;
+            border-radius: 8px;
+            background-color: #e9f4fc;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .report-links a:hover {
+            background-color: #d3e8f9;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        .report-links a img {
+            margin-right: 10px;
+            width: 24px;
+            height: 24px;
+        }
+
+        /* Back button */
+        .btn-back {
+            display: inline-block;
+            padding: 10px 25px;
+            margin-top: 25px;
+            color: white;
+            background-color: #4CAF50;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background-color 0.3s;
+        }
+        .btn-back:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Payroll Management System</h1>
+        <hr>
+        <div class="report-links">
+            <a href="./empreport.jsp">
+                <img src="https://img.icons8.com/ios-filled/50/000000/user.png" alt="Employee Icon"> Employee Report
+            </a>
+            <a href="./gradereport.jsp">
+                <img src="https://img.icons8.com/ios-filled/50/000000/grade.png" alt="Grade Icon"> Grade Wise Report
+            </a>
+            <a href="./deptreport.jsp">
+                <img src="https://img.icons8.com/ios-filled/50/000000/department.png" alt="Department Icon"> Department Wise Report
+            </a>
+            <a href="./desnreport.jsp">
+                <img src="https://img.icons8.com/ios-filled/50/000000/job.png" alt="Designation Icon"> Designation Wise Report
+            </a>
+            <a href="./payrollreport.jsp">
+                <img src="https://img.icons8.com/ios-filled/50/000000/payroll.png" alt="Payroll Icon"> Payroll Report
+            </a>
+        </div>
+        <a href="javascript:history.back()" class="btn-back">Back</a>
+    </div>
+</body>
+</html>

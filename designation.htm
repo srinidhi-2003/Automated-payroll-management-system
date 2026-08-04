@@ -1,0 +1,130 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designation Master</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f0f8ff, #add8e6);
+            color: #333;
+        }
+        header {
+            background-color: #0056b3;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1, h3 {
+            margin: 10px 0;
+        }
+        .container {
+            max-width: 600px;
+            margin: 30px auto;
+            background: white;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .form-container {
+            padding: 20px;
+        }
+        .form-container table {
+            width: 100%;
+            margin: 10px 0;
+        }
+        .form-container td {
+            padding: 10px;
+        }
+        .form-container input[type="text"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .form-container input[type="submit"],
+        .form-container input[type="reset"] {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-right: 10px;
+        }
+        .form-container input[type="submit"]:hover,
+        .form-container input[type="reset"]:hover {
+            opacity: 0.8;
+        }
+        input[type="submit"] {
+            background-color: #0056b3;
+            color: white;
+        }
+        input[type="reset"] {
+            background-color: #28a745;
+            color: white;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #0056b3;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+    <script>
+        function back() {
+            document.dept1.action = "./registration.jsp";
+            document.dept1.submit();
+        }
+        function validateCode() {
+            var code = document.dept1.desncode.value;
+            if (!isNaN(code)) {
+                alert("Please enter a valid designation code.");
+                document.dept1.desncode.focus();
+                document.dept1.desncode.value = "";
+            }
+        }
+        function validateDesc() {
+            var desc = document.dept1.desndesc.value;
+            if (!isNaN(desc)) {
+                alert("Please enter a valid designation description.");
+                document.dept1.desndesc.focus();
+                document.dept1.desndesc.value = "";
+            }
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <h1>Payroll Management System</h1>
+    </header>
+    <div class="container">
+        <div class="form-container">
+            <h3>Designation Master</h3>
+            <form action="./desnmaster.jsp" name="dept1">
+                <table>
+                    <tr>
+                        <td><label for="desncode">Designation Code:</label></td>
+                        <td><input type="text" id="desncode" name="desncode" onblur="validateCode()"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="desndesc">Designation Description:</label></td>
+                        <td><input type="text" id="desndesc" name="desndesc" onblur="validateDesc()"></td>
+                    </tr>
+                </table>
+                <div style="text-align: center; margin-top: 20px;">
+                    <input type="submit" value="Save">
+                    <input type="reset" value="Add New">
+                    <input type="button" value="Back" onclick="back()">
+                </div>
+            </form>
+        </div>
+    </div>
+    <footer>
+        &copy; 2024 Payroll Management System
+    </footer>
+</body>
+</html>

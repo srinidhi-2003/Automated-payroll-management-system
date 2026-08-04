@@ -1,0 +1,172 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payroll System - Department Master</title>
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #007bff;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .container {
+            width: 60%;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .container h3 {
+            text-align: center;
+            font-size: 1.8rem;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            font-size: 1.1rem;
+            color: #333;
+            width: 30%;
+        }
+
+        .form-group input {
+            width: 65%;
+            padding: 10px;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .form-group input:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .button-container input {
+            width: 120px;
+            height: 35px;
+            margin: 0 10px;
+            font-size: 1rem;
+            color: white;
+            background-color: #007bff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .button-container input:hover {
+            background-color: #0056b3;
+        }
+
+        .button-container input:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Payroll Management System</h1>
+</header>
+
+<div class="container">
+    <h3>Department Master</h3>
+    <form action="./dept_desnmaster.jsp" name="dept1">
+        <div class="form-group">
+            <label for="deptcode">Dept Code</label>
+            <input type="text" name="deptcode" id="deptcode" onblur="dcode()" required>
+        </div>
+
+        <div class="form-group">
+            <label for="deptdesc">Dept Description</label>
+            <input type="text" name="deptdesc" id="deptdesc" onblur="ddesc()" required>
+        </div>
+
+        <div class="button-container">
+            <input type="submit" value="SAVE">
+            <input type="reset" value="ADD NEW">
+            <input type="submit" value="DELETE" onclick="deldept()">
+            <input type="submit" value="BACK" onclick="back()">
+        </div>
+    </form>
+</div>
+
+<footer>
+    <p>&copy; 2024 Payroll Management System</p>
+</footer>
+
+<script language="JavaScript">
+    function back() {
+        document.dept1.action = "./registration.jsp";
+        document.dept1.submit();
+    }
+
+    function dcode() {
+        var d = document.dept1.deptcode.value;
+        if (!isNaN(d)) {
+            alert("Enter a valid dept code");
+            document.dept1.deptcode.focus();
+            document.dept1.deptcode.value = "";
+        }
+    }
+
+    function ddesc() {
+        var ds = document.dept1.deptdesc.value;
+        if (!isNaN(ds)) {
+            alert("Enter a valid dept description");
+            document.dept1.deptdesc.focus();
+            document.dept1.deptdesc.value = "";
+        }
+    }
+
+    function deldept() {
+        document.dept1.action = "./deldept.jsp";
+        document.dept1.submit();
+    }
+</script>
+
+</body>
+</html>
