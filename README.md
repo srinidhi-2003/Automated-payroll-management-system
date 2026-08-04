@@ -98,6 +98,7 @@ How to Run
 7. Open your browser.
 
 Screenshots
+
  <img width="752" height="766" alt="Screenshot 2026-08-04 190202" src="https://github.com/user-attachments/assets/c2a72166-7c11-4649-852b-f93c7147e633" />
  <img width="676" height="629" alt="image" src="https://github.com/user-attachments/assets/a2f7e764-8ab0-41d5-a128-57a9f73480a8" />
  <img width="659" height="671" alt="image" src="https://github.com/user-attachments/assets/0ba265a3-7ede-4515-a953-5e071580ec66" />
